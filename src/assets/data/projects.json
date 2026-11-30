@@ -129,7 +129,7 @@
   {
     "id": 17,
     "date": "2026",
-    "description": "A drawing take-off automation system for a Japanese aluminium fabricator that reads CAD handrail and louver shop drawings and extracts part numbers, cut lengths and piece counts, keeping the evidence behind each value for approvers. Built with Next.js, FastAPI, MySQL, Docker and Claude AI.",
+    "description": "An AI-driven take-off automation system for a Japanese aluminium fabricator that reads CAD handrail and louver shop drawings and extracts part numbers, cut lengths and piece counts. Built with Next.js, FastAPI, MySQL, Docker and Claude AI.",
     "link": null,
     "image": "images/p0.jpg",
     "title": "Drawing Take-off Automation"
