@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Keanu John Orig — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 12mm 14mm; }
+  * { box-sizing: border-box; }
+  :root { --navy: #00346a; --text: #222; }
+  body {
+    margin: 0;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 9.5pt;
+    line-height: 1.4;
+    color: var(--text);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10pt; }
+  header h1 { margin: 0; font-size: 21pt; font-weight: 800; color: var(--navy); line-height: 1.1; }
+  header .role { font-size: 13pt; font-weight: 700; color: var(--navy); margin-top: 2pt; }
+  header .portfolio { font-size: 9pt; font-weight: 700; color: var(--navy); margin-top: 5pt; text-decoration: none; display: block; }
+  header .contact { text-align: right; font-size: 10.5pt; line-height: 1.6; }
+  header .contact .city { font-size: 12.5pt; }
+
+  h2 {
+    background: var(--navy);
+    color: #fff;
+    font-size: 10.5pt;
+    font-weight: 800;
+    margin: 8pt 0 5pt;
+    padding: 3pt 5pt;
+    break-after: avoid;
+  }
+  h3 { font-size: 11pt; font-weight: 800; margin: 7pt 0 3pt; break-after: avoid; }
+
+  .skills { display: grid; grid-template-columns: max-content 1fr; gap: 4pt 7pt; padding-left: 2pt; }
+  .skills dt { font-weight: 800; display: flex; align-items: center; gap: 4pt; white-space: nowrap; }
+  .skills dt svg { width: 11pt; height: 11pt; }
+  .skills dd { margin: 0; }
+
+  p { margin: 0; text-align: justify; }
+
+  .job { margin: 0 0 6pt 3pt; break-inside: avoid; }
+  .job .title { font-weight: 700; }
+  .job .company { font-style: italic; }
+  ul { margin: 2pt 0 0; padding-left: 16pt; }
+  li { margin-bottom: 1.5pt; }
+  .projects li { break-inside: avoid; }
+
+  .entry { margin: 0 0 6pt 4pt; break-inside: avoid; }
+  .entry .name { font-weight: 700; }
+  .entry .sub { font-style: italic; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>KEANU JOHN ORIG</h1>
+    <div class="role">Full Stack Software Engineer</div>
+    <a class="portfolio" href="https://portfolio-orig-vue.vercel.app">Portfolio: portfolio-orig-vue.vercel.app</a>
+  </div>
+  <div class="contact">
+    <div class="city">Mandaluyong City</div>
+    <div>+639174513413</div>
+    <div>keanujohnorig@gmail.com</div>
+  </div>
+</header>
+
+<h2>AREAS OF EXPERTISE:</h2>
+<dl class="skills">
+  <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.5 3.5L17 9"/></svg>PROGRAMMING:</dt>
+  <dd>JavaScript • TypeScript • Python • PHP • Java • C# • Dart</dd>
+  <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.5 3.5L17 9"/></svg>FRAMEWORKS:</dt>
+  <dd>Laravel • Lumen • Node • FastAPI • Django • Spring Boot • .NET<br>Vue • React • Next • Three.js • Flutter • PyQt6</dd>
+  <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.5 3.5L17 9"/></svg>DATABASE:</dt>
+  <dd>MySQL • PostgreSQL • MongoDB • Prisma</dd>
+  <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.5 3.5L17 9"/></svg>AI / LLM:</dt>
+  <dd>Agentic AI • LLM Integration • AI Coding Agents • MCP • Prompt &amp; Context Engineering</dd>
+  <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.5 3.5L17 9"/></svg>CLOUD &amp; DEVOPS:</dt>
+  <dd>Docker • AWS • GCP • GitHub Actions • Kong API Gateway • Apigee</dd>
+  <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.5 3.5L17 9"/></svg>TESTING &amp; TOOLS:</dt>
+  <dd>Pytest • Playwright • Selenium • BeautifulSoup</dd>
+</dl>
+
+<h2>PROFESSIONAL SUMMARY:</h2>
+<p>Full Stack Software Engineer building AI-driven web, desktop and automation solutions for Japanese
+clients, from architecture to deployment. Experienced across frontend, backend and cloud, with a
+licensed Electronics Engineering and instrumentation background that brings a systems-oriented,
+detail-focused approach to every project.</p>
+
+<h2>PROFESSIONAL EXPERIENCE:</h2>
+
+<div class="job">
+  <div class="title">Software Engineer</div>
+  <div><span class="company">IMAS Tech</span> &nbsp;|&nbsp; December 2024 – Present</div>
+  <ul>
+    <li>Building AI-powered tools for Japanese SMEs, including CAD drawing extraction, AI-OCR bookkeeping and lead scoring, using the Claude and OpenAI APIs.</li>
+    <li>Delivered Python desktop applications for Kyushu University's radiation simulation research (PHITS Monte Carlo, DICOM CT dose analysis).</li>
+    <li>Own projects end to end: architecture, Docker, AWS, CI/CD with automated tests, and communication with Japanese stakeholders.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="title">Software Engineer</div>
+  <div><span class="company">HIPE JAPAN INC.</span> &nbsp;|&nbsp; June 2024 – October 2025 <span style="font-size:9pt">(engagement absorbed by IMAS Tech)</span></div>
+  <ul>
+    <li>Developed and maintained full-stack applications, contributing to enhanced user experiences and system functionality.</li>
+    <li>Adapted to client-specific tech stacks, continuously upskilling in various programming languages and technologies to ensure successful project delivery.</li>
+    <li>Integrated CI/CD pipelines for automated testing and deployment, enhancing development efficiency.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="title">Backend Developer</div>
+  <div><span class="company">PETNET INC.</span> &nbsp;|&nbsp; April 2022 – June 2024</div>
+  <ul>
+    <li>Developed and optimized RESTful APIs, microservices, and backend services using Laravel, Lumen, and Node.js.</li>
+    <li>Participated in the full Software Development Life Cycle (SDLC), from requirements gathering to deployment.</li>
+    <li>Implemented Google Cloud Logging, significantly reducing troubleshooting time and improving system reliability.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="title">Instrumentation and Control Engineer 3</div>
+  <div><span class="company">CHIYODA PHILIPPINES CORPORATION</span> &nbsp;|&nbsp; September 2018 – April 2022</div>
+  <ul>
+    <li>Oversaw and expedited projects in construction, instrument, and system design deliverables.</li>
+    <li>Developed and optimized data processing tools to streamline AutoCAD integration.</li>
+  </ul>
+</div>
+
+<h2>RELEVANT PROJECTS:</h2>
+<div class="projects">
+  <h3>AI &amp; Web Development</h3>
+  <ul>
+    <li><b>Drawing Take-off Automation</b> – An AI-driven system for a Japanese aluminium fabricator that reads CAD handrail and louver shop drawings and extracts part numbers, cut lengths and piece counts for ordering. Built with Next.js, FastAPI, MySQL, Docker and the Claude API, with GitHub Actions CI and Playwright end&#8209;to&#8209;end tests.</li>
+    <li><b>Electronic Record-Keeping System</b> – A full-stack bookkeeping and invoicing web app built with Next.js, TypeScript, Prisma and PostgreSQL. Features multi-tenant management, PDF invoice generation, accounting ledgers with CSV export, and OpenAI GPT-4o Vision for automated document extraction.</li>
+    <li><b>Sales Lead Ranking</b> – Built a React + FastAPI platform on AWS Fargate that crawls, de-duplicates and AI&#8209;scores prospects via GPT-4o, Google Ads/CSE and HubSpot APIs, slashing manual lead research by ~80%.</li>
+    <li><b>Glamday Style (Hotel Property Management System)</b> – Developed a Laravel-based system for managing reservations, payments and third-party SOAP API integrations for a Japanese hotel chain.</li>
+    <li><b>Pera Remit Partner System</b> – Led the development of a partner system using Lumen and Vue.js. Served as the subject matter expert, optimizing system architecture and API performance.</li>
+    <li><b>Web Treasury System</b> – Contributed to automating treasury operations using Laravel and Google Cloud Scheduler, enhancing financial transaction tracking.</li>
+  </ul>
+
+  <h3>Desktop Development &amp; Automation</h3>
+  <ul>
+    <li><b>RT-PHITS CT Dose GUI</b> – A PyQt6 desktop app for Kyushu University that automates CT patient-dose calculation with PHITS Monte Carlo simulation. Features DICOM CT import, a 4-pane viewer, PHITS input generation with live run logs, and dose overlay with ROI/VOI/profile analysis.</li>
+    <li><b>PHITS Radiation Simulator GUI</b> – A desktop GUI editor for PHITS Monte Carlo radiation simulation, built with Python. Features 2D/3D viewport rendering, tetrahedral mesh visualization and multi-section editing.</li>
+    <li><b>Haneda Parking Reservation System</b> – A high-speed scraping and automation tool for booking parking slots using Selenium and BeautifulSoup, with a PyQt UI for rapid execution.</li>
+    <li><b>Instagram Automation</b> – Developed and deployed a Python-based Instagram automation bot using AWS (EC2, Lambda, EventBridge, RDS), packaged with PyInstaller.</li>
+    <li><b>Hotpepper Project (Salon Social Media Automation)</b> – Automated posting of salon content to Instagram, Google and Twitter using Selenium, with a Tkinter UI.</li>
+  </ul>
+
+  <h3>Mobile Development</h3>
+  <ul>
+    <li><b>HRIS Mobile Application</b> – A Flutter-based Human Resource Information System with Bloc state management, featuring leave management, attendance tracking and employee records.</li>
+  </ul>
+</div>
+
+<h2>EDUCATION:</h2>
+<div class="entry">
+  <div class="name">Bachelor of Science in Electronics and Communications Engineering</div>
+  <div class="sub">FEU - Institute of Technology</div>
+  <div>2011 - 2017</div>
+</div>
+
+<h2>CERTIFICATIONS / LICENSES:</h2>
+<div class="entry">
+  <div class="name">Licensed Electronics Engineer</div>
+  <div>License No.: 0069885</div>
+</div>
+<div class="entry">
+  <div class="name">Licensed Electronics Technician</div>
+  <div>License No.: 0016602</div>
+</div>
+<div class="entry">
+  <div class="name">Full Stack Web Development Certificate</div>
+  <div class="sub">Zuitt Coding Bootcamp | Sept 2021 – Jan 2022</div>
+  <div>Certification No.: DPC-0139-0018</div>
+</div>
+
+</body>
+</html>
